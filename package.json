@@ -1,0 +1,9 @@
+{
+  "name": "taskflow",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TaskFlow remote management frontend",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
